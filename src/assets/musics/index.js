@@ -1,0 +1,31 @@
+const musics = {
+  workout: {
+    barking: require("~/assets/musics/barking.mp3"),
+    believer: require("~/assets/musics/believer.mp3"),
+    blindingLights: require("~/assets/musics/blindingLights.mp3"),
+    bRODYAGAFUNK: require("~/assets/musics/bRODYAGAFUNK.mp3"),
+    burnDownYourThrone: require("~/assets/musics/burnDownYourThrone.mp3"),
+    candyShop: require("~/assets/musics/candyShop.mp3"),
+    cradles: require("~/assets/musics/cradles.mp3"),
+    eNOUGH: require("~/assets/musics/eNOUGH.mp3"),
+    eternxlkzSLAY: require("~/assets/musics/eternxlkzSLAY.mp3"),
+    fearless: require("~/assets/musics/fearless.mp3"),
+    fINALROUND: require("~/assets/musics/fINALROUND.mp3"),
+    firework: require("~/assets/musics/firework.mp3"),
+    heathens: require("~/assets/musics/heathens.mp3"),
+    LOOKAtME: require("~/assets/musics/LOOKAtME.mp3"),
+    dress: require("~/assets/musics/dress.mp3"),
+    eclipse: require("~/assets/musics/eclipse.mp3"),
+    insomnia: require("~/assets/musics/insomnia.mp3"),
+    neoni: require("~/assets/musics/neoni.mp3"),
+    nextToYou: require("~/assets/musics/nextToYou.mp3"),
+    numbThePain: require("~/assets/musics/numbThePain.mp3"),
+    prayerInC: require("~/assets/musics/prayerInC.mp3"),
+    royalty: require("~/assets/musics/royalty.mp3"),
+  },
+  readyGo: require("~/assets/musics/readyGo.mp3"),
+  roboticCountdown: require("~/assets/musics/robotic-countdown-43935.mp3"),
+  threeCountToZero: require("~/assets/musics/threeCountToZero.mp3"),
+};
+
+export default musics;

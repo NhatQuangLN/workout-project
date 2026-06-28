@@ -1,13 +1,154 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
+}
+.countdown-timer {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 10px solid green;
+  display: inline-block;
+  font-size: 100px;
+  background-color: rgb(228 228 228 / 80%);
+  position: absolute;
+}
+.progress-cover {
+  height: 180px;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+  width: 70%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.progress {
+  margin-bottom: 20px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+.progress progress {
+  width: 100%;
+}
+.percent {
+  position: absolute;
+  right: 10px;
+  bottom: 16px;
+  font-size: larger;
+}
+.music-group {
+  position: absolute;
+  left: 10px;
+  bottom: 16px;
+  font-size: larger;
+  cursor: pointer;
+}
+.music-group span {
+  color: rgb(32, 32, 32);
+}
+.music-group span:hover {
+  color: black;
+}
+.music-group span:active {
+  opacity: 0.7;
+}
+.audio {
+  visibility: hidden;
+}
+.start-btn {
+  margin-right: 20px;
+  background-color: green;
+  color: #fff;
+}
+.start-btn:hover {
+  background-color: rgb(0, 97, 0);
+}
+.start-btn:active,
+.reset-btn:active {
+  opacity: 0.5;
+}
+.reset-btn:hover {
+  background-color: #bebebe;
+}
+.btn-control {
+  margin-top: 15px;
+}
+button {
+  padding: 12px 18px;
+  min-width: 100px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.5s;
+}
+.config {
+  padding-top: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 600px;
+}
+.each-config {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  column-gap: 40px;
+  margin-bottom: 10px;
+}
+.haicham {
+  position: absolute;
+  left: 50%;
+}
+input {
+  padding: 12px 10px;
+  min-width: 220px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.cover-top {
+  position: absolute;
+  width: 100vw;
+  height: 38vh;
+  background-color: rgb(196 196 196 / 80%);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  bottom: 0;
+}
+.cover-top span {
+  margin-bottom: 50px;
+  font-size: 100px;
+  font-weight: bold;
+}
+.border-red {
+  border-color: red;
+}
+.ct-animate-blink {
+  animation: blink 0.5s infinite;
+  animation-fill-mode: both;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
 }
